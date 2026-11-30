@@ -1,0 +1,1 @@
+[2026-11-23 19:33:45] PDOException: SQLSTATE[HY000] [1049] Unknown database 'fintrack_db' @ C:\xampp\htdocs\fintrack\includes\functions.php:20
